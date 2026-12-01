@@ -1,0 +1,6 @@
+# Notas de trabajo y material con licencia (prompts de MotionSites): no se publican
+docs/
+PROMPT-portfolio-3d.md
+.claude/
+.playwright-mcp/
+node_modules/

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nauzet Doreste · ASIR, ciberseguridad y automatización</title>
+  <meta name="description" content="Portfolio de Nauzet Doreste: estudiante de 2º de ASIR y del Máster en Ciberseguridad, en prácticas en CorGon CyberSolutions (Linux, pentesting y forense). Proyectos de sistemas, seguridad y automatización con IA." />
+  <meta name="theme-color" content="#050706" />
+  <meta name="author" content="Nauzet Doreste García" />
+  <link rel="canonical" href="https://ndoreste.github.io/portfolio-3d/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:title" content="Nauzet Doreste · ASIR, ciberseguridad y automatización" />
+  <meta property="og:description" content="Sistemas Linux, redes, pentesting y automatización con n8n y LLM. Proyectos reales en GitHub." />
+  <meta property="og:url" content="https://ndoreste.github.io/portfolio-3d/" />
+  <meta property="og:image" content="https://ndoreste.github.io/portfolio-3d/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.min.js" crossorigin />
+  <link rel="stylesheet" href="src/css/main.css" />
+  <script type="importmap">{
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.min.js",
+      "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.mjs"
+    }
+  }</script>
+  <script>try{if(sessionStorage.getItem('booted')||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('no-boot')}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <div id="boot" aria-hidden="true">
+    <pre id="boot-log"></pre>
+    <p class="boot-skip">pulsa cualquier tecla para saltar</p>
+  </div>
+
+  <div id="field" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="brand" href="#hero" aria-label="nau@gc:~$ — volver al inicio">
+      <span class="brand-user">nau</span><span class="brand-at">@</span><span class="brand-host">gc</span><span class="brand-path">:~$</span><span class="caret" aria-hidden="true"></span>
+    </a>
+    <nav aria-label="Secciones">
+      <ul>
+        <li><a href="#sobre-mi">sobre mí</a></li>
+        <li><a href="#proyectos">proyectos</a></li>
+        <li><a href="#stack">stack</a></li>
+        <li><a href="#trayectoria">trayectoria</a></li>
+        <li><a href="#contacto">contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero" aria-labelledby="title">
+      <p class="eyebrow mono"><span class="prompt">$</span> whoami</p>
+      <h1 id="title">Nauzet<br />Doreste</h1>
+      <p class="role mono" id="role">ASIR <span>·</span> Ciberseguridad <span>·</span> Automatización</p>
+      <p class="lede" id="lede">
+        Estudio 2º de ASIR y el Máster en Ciberseguridad, y hago las prácticas en
+        <strong>CorGon CyberSolutions</strong>: Linux, pentesting y forense.
+        Desde Gran Canaria.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="https://www.linkedin.com/in/nauzet-doreste-garcia" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <p class="hint mono" aria-hidden="true">scroll</p>
+    </section>
+
+    <section class="section about" id="sobre-mi" aria-labelledby="about-title">
+      <div class="section-head">
+        <p class="eyebrow mono"><span class="prompt">$</span> cat sobre-mi.txt</p>
+        <h2 id="about-title">De desactivar explosivos a asegurar sistemas</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Empecé como especialista TEDAX en el Ejército de Tierra: procedimientos estrictos, trabajo en equipo y decisiones bajo presión. Después llegaron dos décadas de atención al cliente, en las que llegué a dirigir una tienda con un equipo de 6 a 10 personas.</p>
+          <p>Hoy llevo esa disciplina a los sistemas: administro Linux, monto redes segmentadas, automatizo con n8n y LLM y me formo en pentesting y análisis forense. Documento lo que construyo y lo publico en GitHub, sin secretos.</p>
+        </div>
+        <article class="fct" aria-labelledby="fct-title">
+          <p class="fct-status mono"><span class="dot" aria-hidden="true"></span> en curso · desde nov. 2026</p>
+          <h3 id="fct-title">Cybersecurity Intern</h3>
+          <p class="fct-org">CorGon CyberSolutions · prácticas FCT · remoto</p>
+          <ul class="fct-list mono">
+            <li>administración de sistemas Linux</li>
+            <li>pruebas de penetración</li>
+            <li>análisis forense digital</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-head">
+        <p class="eyebrow mono"><span class="prompt">$</span> ls ~/proyectos</p>
+        <h2 id="projects-title">Proyectos</h2>
+        <p class="section-sub">Lo que he construido para aprender y para usar a diario. Todo el código público está en GitHub; los proyectos privados enlazan solo a su demo.</p>
+      </div>
+      <div class="filters mono" role="group" aria-label="Filtrar proyectos por área" id="filters"></div>
+      <div class="featured" id="featured" aria-live="polite"></div>
+      <h3 class="sub-title mono">más proyectos</h3>
+      <div class="more" id="more"></div>
+      <details class="archive" id="archive">
+        <summary class="mono"><span class="prompt">$</span> ls -la ~/archivo-2025 <span class="archive-count" id="archive-count"></span></summary>
+        <div class="archive-body" id="archive-body"></div>
+      </details>
+    </section>
+
+    <section class="section stack" id="stack" aria-labelledby="stack-title">
+      <div class="section-head">
+        <p class="eyebrow mono"><span class="prompt">$</span> cat stack.conf</p>
+        <h2 id="stack-title">Stack</h2>
+      </div>
+      <div class="term" role="region" aria-label="Tecnologías agrupadas por área">
+        <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span><em class="mono">stack.conf — nau@gc</em></div>
+        <dl class="stack-list mono">
+          <div><dt>[sistemas]</dt><dd>Linux · Ubuntu Server · BIND9 · Apache/HTTPS · Samba · UFW · fail2ban · copias de seguridad · Docker</dd></div>
+          <div><dt>[redes]</dt><dd>VLAN · routing inter-VLAN · ACL · DHCP · Cisco Packet Tracer</dd></div>
+          <div><dt>[seguridad]</dt><dd>pentesting · forense digital · hardening · gestión de secretos · OWASP</dd></div>
+          <div><dt>[automatización_ia]</dt><dd>n8n · LLM · OpenRouter · Claude Code · bots de Telegram · Python</dd></div>
+          <div><dt>[desarrollo]</dt><dd>Node.js · Express · REST APIs · Postman · JavaScript · React · Three.js</dd></div>
+          <div><dt>[datos]</dt><dd>MySQL · PostgreSQL · MongoDB · XML/XSLT</dd></div>
+          <div><dt>[idiomas]</dt><dd>español nativo · inglés profesional básico (B2 en curso)</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section path" id="trayectoria" aria-labelledby="path-title">
+      <div class="section-head">
+        <p class="eyebrow mono"><span class="prompt">$</span> history</p>
+        <h2 id="path-title">Trayectoria</h2>
+      </div>
+      <ol class="timeline">
+        <li class="tl tl-now">
+          <p class="tl-date mono">2026 — hoy</p>
+          <div><h3>Cybersecurity Intern · CorGon CyberSolutions</h3><p>Prácticas FCT en remoto: administración de sistemas Linux, pentesting y forense digital.</p><span class="tl-kind mono">experiencia</span></div>
+        </li>
+        <li class="tl">
+          <p class="tl-date mono">2026 — 2027</p>
+          <div><h3>Certificado B2 de inglés · EOI de Telde</h3><p>En curso, a la vez que ASIR y el máster.</p><span class="tl-kind mono">formación</span></div>
+        </li>
+        <li class="tl">
+          <p class="tl-date mono">2025 — 2027</p>
+          <div><h3>Máster en Ciberseguridad · thePower</h3><p>En curso. Formación práctica basada en laboratorios.</p><span class="tl-kind mono">formación</span></div>
+        </li>
+        <li class="tl">
+          <p class="tl-date mono">2025 — 2027</p>
+          <div><h3>CFGS ASIR · thePower</h3><p>2º curso. Linux (DNS, web, Samba, cortafuegos, copias), redes con Packet Tracer, MySQL, XML/XSLT, hardware y cloud. Proyecto intermodular: ASIR Infra Lab.</p><span class="tl-kind mono">formación</span></div>
+        </li>
+        <li class="tl">
+          <p class="tl-date mono">2025</p>
+          <div><h3>Curso de Iniciación al Desarrollo con IA · BIG school</h3><p>Certificado de asistencia.</p><span class="tl-kind mono">certificación</span></div>
+        </li>
+        <li class="tl">
+          <p class="tl-date mono">2017 — hoy</p>
+          <div><h3>Recepcionista · TIRMA</h3><p>Primer punto de contacto, centralita de dirección y apoyo administrativo, con manejo discreto de información confidencial.</p><span class="tl-kind mono">experiencia</span></div>
+        </li>
+        <li class="tl">
+          <p class="tl-date mono">2004 — 2016</p>
+          <div><h3>Comercio deportivo · Foot Locker, Impacto Intersport, Estadio Sport</h3><p>Ventas, gestión de stock y, como encargado de tienda, liderazgo de un equipo de 6 a 10 personas con turnos e inventario.</p><span class="tl-kind mono">experiencia</span></div>
+        </li>
+        <li class="tl">
+          <p class="tl-date mono">1999 — 2003</p>
+          <div><h3>Soldado profesional (TEDAX) · Ejército de Tierra</h3><p>Especialidad de desactivación de explosivos: procedimientos estrictos, trabajo en equipo y decisiones bajo presión.</p><span class="tl-kind mono">experiencia</span></div>
+        </li>
+        <li class="tl">
+          <p class="tl-date mono">1996 — 1999</p>
+          <div><h3>Bachillerato LOGSE · IES Pérez Galdós, y 1º de ASI · IES El Rincón</h3><p>Primer contacto con la administración de sistemas.</p><span class="tl-kind mono">formación</span></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section contact" id="contacto" aria-labelledby="contact-title">
+      <div class="section-head">
+        <p class="eyebrow mono"><span class="prompt">$</span> ./contacto.sh</p>
+        <h2 id="contact-title">Hablemos</h2>
+        <p class="section-sub">Busco empleo en sistemas y ciberseguridad en Gran Canaria, en presencial, híbrido o remoto. Escríbeme por LinkedIn.</p>
+      </div>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/nauzet-doreste-garcia" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/ndoreste" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+      <div class="term shell" id="shell">
+        <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span><em class="mono">bash — nau@gc</em></div>
+        <div class="shell-out mono" id="shell-out" aria-live="polite">
+          <p>Prueba la terminal: escribe <kbd>help</kbd> y pulsa Intro.</p>
+        </div>
+        <form class="shell-form mono" id="shell-form" autocomplete="off">
+          <label for="shell-in"><span class="prompt">nau@gc:~$</span></label>
+          <input id="shell-in" name="cmd" type="text" spellcheck="false" autocapitalize="off" aria-label="Comando de la terminal" />
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot mono">
+    <p>© 2026 Nauzet Doreste · construido con Three.js · <a href="https://github.com/ndoreste" target="_blank" rel="noopener">github.com/ndoreste</a></p>
+    <button type="button" class="motion-toggle" id="motion-toggle" hidden></button>
+    <p class="foot-stats" id="stats" aria-hidden="true"></p>
+  </footer>
+
+  <script type="module" src="src/js/main.js"></script>
+</body>
+</html>
