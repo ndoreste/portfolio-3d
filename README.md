@@ -1,11 +1,11 @@
 # Portfolio 3D · Nauzet Doreste
 
-Portfolio personal: ASIR, ciberseguridad y automatización. Una sola página con una escena Three.js (nube de partículas con forma de escudo que reacciona al cursor y al scroll), proyectos de GitHub, stack, trayectoria y una mini terminal.
+Portfolio personal: desarrollo con IA y automatizaciones con LLM, con base en sistemas y ciberseguridad. Una sola página con una escena Three.js ligada al scroll (nube de partículas que pasa de árbol a cubo sobre un suelo de ondas), proyectos de GitHub, stack y trayectoria.
 
-- **Stack:** HTML, CSS y JavaScript (módulos ES), [Three.js](https://threejs.org) 0.185.1 y Lenis 1.1.18 por CDN. Sin build ni backend.
+- **Stack:** HTML, CSS y JavaScript. Three.js r179 va empaquetado en `src/js/scene.js` junto con la escena. Sin build ni backend.
+- **Fuentes:** Geist y Geist Pixel (Vercel, OFL), servidas desde `assets/fonts/`. Iconos del stack: [Simple Icons](https://simpleicons.org) (CC0).
 - **Datos:** `src/data/projects.json`.
-- **Accesibilidad:** respeta `prefers-reduced-motion` (escena estática; se puede activar la animación desde el pie de página).
-- **Base de diseño:** template *Particle Field* de MotionSites, adaptado.
+- **Base de diseño:** plantilla *Anchor AI* de MotionSites, adaptada.
 
 ## En local
 

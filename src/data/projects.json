@@ -1,22 +1,5 @@
 [
   {
-    "slug": "asir-infra-lab",
-    "name": "ASIR Infra Lab",
-    "summary": "Infraestructura TI de una empresa ficticia: servidor Ubuntu con BIND9, Apache HTTPS, Samba, UFW y fail2ban, y red segmentada en 9 VLANs con ACLs.",
-    "highlights": [
-      "Servidor Ubuntu Server 24.04 con DNS, web HTTPS, Samba, cortafuegos, fail2ban y copias de seguridad programadas",
-      "Red corporativa en Packet Tracer con 9 VLANs, routing inter-VLAN, DHCP y ACLs",
-      "Proyecto intermodular en equipo; la documentación describe lo realmente configurado, contrastado con las capturas"
-    ],
-    "stack": ["Ubuntu Server", "BIND9", "Apache", "Samba", "UFW", "fail2ban", "Packet Tracer", "MySQL", "XML/XSLT"],
-    "repo": "https://github.com/ndoreste/asir-infra-lab",
-    "demo": null,
-    "tier": "featured",
-    "year": 2026,
-    "tags": ["Sistemas", "Ciberseguridad"],
-    "private": false
-  },
-  {
     "slug": "ai-agent-ecosystem",
     "name": "Ecosistema de agentes de IA",
     "summary": "Caso de estudio sobre cómo organizo y opero agentes de IA en un VPS con Docker, gateways con allowlist y gestión de secretos.",
@@ -25,46 +8,22 @@
       "Mensajería como interfaz, con un gateway que filtra quién puede hablar con el agente",
       "Estado privado fuera de Git: solo se publica el patrón, con identificadores anonimizados"
     ],
-    "stack": ["Docker", "VPS", "Telegram", "Discord", "OpenRouter"],
+    "stack": [
+      "Docker",
+      "VPS",
+      "Telegram",
+      "Discord",
+      "OpenRouter"
+    ],
     "repo": "https://github.com/ndoreste/ai-agent-ecosystem",
     "demo": null,
     "tier": "featured",
     "year": 2026,
-    "tags": ["Automatización/IA", "Sistemas", "Ciberseguridad"],
-    "private": false
-  },
-  {
-    "slug": "asir-knowledge-graph-3d",
-    "name": "ASIR Knowledge Graph 3D",
-    "summary": "Grafo 3D interactivo de mis apuntes de ASIR en Obsidian, con pipeline en Node.js y render en Canvas sin dependencias.",
-    "highlights": [
-      "Script sin dependencias que analiza el frontmatter y los wikilinks, y avisa de notas huérfanas y enlaces rotos",
-      "Build público que elimina datos privados y falla si se filtra algo",
-      "Vídeo de demostración renderizado fotograma a fotograma con Playwright y ffmpeg"
+    "tags": [
+      "Automatización/IA",
+      "Sistemas",
+      "Ciberseguridad"
     ],
-    "stack": ["Node.js", "Canvas 2D", "Obsidian", "Playwright", "ffmpeg"],
-    "repo": "https://github.com/ndoreste/asir-knowledge-graph-3d",
-    "demo": "https://ndoreste.github.io/asir-knowledge-graph-3d/",
-    "tier": "featured",
-    "year": 2026,
-    "tags": ["Web", "Automatización/IA"],
-    "private": false
-  },
-  {
-    "slug": "n8n-automation-lab",
-    "name": "n8n Automation Lab",
-    "summary": "Workflows reales de n8n exportados sin secretos: briefing diario de IA con LLM hacia Telegram y traductor técnico de labs de ciberseguridad.",
-    "highlights": [
-      "Daily AI Briefing: revisa unas 100 fuentes, pide a un LLM un informe en JSON y lo envía por Telegram cada día",
-      "Cyber Lab Translator: extensión de Chrome y webhook autenticado que traduce salas de TryHackMe y pwn.college sin resolver el lab",
-      "Exportaciones anonimizadas y documentadas nodo a nodo; nada se publica automáticamente"
-    ],
-    "stack": ["n8n", "JavaScript", "OpenRouter", "Telegram Bot API", "Chrome MV3"],
-    "repo": "https://github.com/ndoreste/n8n-automation-lab",
-    "demo": null,
-    "tier": "featured",
-    "year": 2026,
-    "tags": ["Automatización/IA", "Ciberseguridad"],
     "private": false
   },
   {
@@ -76,12 +35,71 @@
       "Acciones simples inmediatas y tareas largas delegadas a Claude Code dentro de la carpeta del proyecto",
       "Pide permiso por voz antes de acciones como enviar un correo"
     ],
-    "stack": ["Python", "Claude Code", "Windows 11", "OpenJarvis"],
+    "stack": [
+      "Python",
+      "Claude Code",
+      "Windows 11",
+      "OpenJarvis"
+    ],
     "repo": "https://github.com/ndoreste/jarvis-claude-voice",
     "demo": null,
     "tier": "featured",
     "year": 2026,
-    "tags": ["Automatización/IA"],
+    "tags": [
+      "Automatización/IA"
+    ],
+    "private": false
+  },
+  {
+    "slug": "n8n-automation-lab",
+    "name": "n8n Automation Lab",
+    "summary": "Workflows reales de n8n exportados sin secretos: briefing diario de IA con LLM hacia Telegram y traductor técnico de labs de ciberseguridad.",
+    "highlights": [
+      "Daily AI Briefing: revisa unas 100 fuentes, pide a un LLM un informe en JSON y lo envía por Telegram cada día",
+      "Cyber Lab Translator: extensión de Chrome y webhook autenticado que traduce salas de TryHackMe y pwn.college sin resolver el lab",
+      "Exportaciones anonimizadas y documentadas nodo a nodo; nada se publica automáticamente"
+    ],
+    "stack": [
+      "n8n",
+      "JavaScript",
+      "OpenRouter",
+      "Telegram Bot API",
+      "Chrome MV3"
+    ],
+    "repo": "https://github.com/ndoreste/n8n-automation-lab",
+    "demo": null,
+    "tier": "featured",
+    "year": 2026,
+    "tags": [
+      "Automatización/IA",
+      "Ciberseguridad"
+    ],
+    "private": false
+  },
+  {
+    "slug": "asir-knowledge-graph-3d",
+    "name": "ASIR Knowledge Graph 3D",
+    "summary": "Grafo 3D interactivo de mis apuntes de ASIR en Obsidian, con pipeline en Node.js y render en Canvas sin dependencias.",
+    "highlights": [
+      "Script sin dependencias que analiza el frontmatter y los wikilinks, y avisa de notas huérfanas y enlaces rotos",
+      "Build público que elimina datos privados y falla si se filtra algo",
+      "Vídeo de demostración renderizado fotograma a fotograma con Playwright y ffmpeg"
+    ],
+    "stack": [
+      "Node.js",
+      "Canvas 2D",
+      "Obsidian",
+      "Playwright",
+      "ffmpeg"
+    ],
+    "repo": "https://github.com/ndoreste/asir-knowledge-graph-3d",
+    "demo": "https://ndoreste.github.io/asir-knowledge-graph-3d/",
+    "tier": "featured",
+    "year": 2026,
+    "tags": [
+      "Web",
+      "Automatización/IA"
+    ],
     "private": false
   },
   {
@@ -93,30 +111,23 @@
       "Defensas OWASP: consultas parametrizadas, validación con zod, Helmet, rate limiting y CORS cerrado",
       "Desplegado en Vercel con Neon; 72 pruebas automatizadas con una cobertura del 98 %"
     ],
-    "stack": ["React", "Express", "PostgreSQL", "JWT", "Vercel", "Neon"],
+    "stack": [
+      "React",
+      "Express",
+      "PostgreSQL",
+      "JWT",
+      "Vercel",
+      "Neon"
+    ],
     "repo": null,
     "demo": "https://nexus-retail-lake.vercel.app",
     "tier": "featured",
     "year": 2026,
-    "tags": ["Web", "Ciberseguridad"],
-    "private": true
-  },
-  {
-    "slug": "interactive-test-platform",
-    "name": "Interactive Test Platform",
-    "summary": "Plataforma de estudio para ASIR con tests autocorregibles, penalización de examen, laboratorio de errores, flashcards y simulacro cronometrado.",
-    "highlights": [
-      "12 tests por asignatura con corrección según el sistema de puntuación del examen",
-      "Laboratorio de errores que genera tests solo con las preguntas falladas, guardadas en localStorage",
-      "Web estática sin backend ni build, adaptada a móvil"
+    "tags": [
+      "Web",
+      "Ciberseguridad"
     ],
-    "stack": ["HTML", "CSS", "JavaScript", "React (CDN)"],
-    "repo": "https://github.com/ndoreste/interactive-test-platform",
-    "demo": "https://ndoreste.github.io/interactive-test-platform/",
-    "tier": "featured",
-    "year": 2026,
-    "tags": ["Web"],
-    "private": false
+    "private": true
   },
   {
     "slug": "nosql-movies-api",
@@ -127,228 +138,384 @@
       "Almacenamiento intercambiable entre MongoDB y memoria",
       "Tests con node:test y Supertest, y colección de Postman con evidencias"
     ],
-    "stack": ["Node.js", "Express", "MongoDB", "Mongoose", "Postman"],
+    "stack": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Mongoose",
+      "Postman"
+    ],
     "repo": "https://github.com/ndoreste/nosql-movies-api",
     "demo": null,
     "tier": "featured",
     "year": 2026,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
-    "slug": "attendance-record-signature-app",
-    "name": "Attendance Record Signature App",
-    "summary": "Aplicación web para registrar asistencia con dos firmas dibujadas en pantalla y exportación del listado a Excel.",
-    "stack": ["Node.js", "Express", "MongoDB", "ExcelJS", "Canvas API"],
-    "repo": "https://github.com/ndoreste/attendance-record-signature-app",
+    "slug": "asir-infra-lab",
+    "name": "ASIR Infra Lab",
+    "summary": "Infraestructura TI de una empresa ficticia: servidor Ubuntu con BIND9, Apache HTTPS, Samba, UFW y fail2ban, y red segmentada en 9 VLANs con ACLs.",
+    "highlights": [
+      "Servidor Ubuntu Server 24.04 con DNS, web HTTPS, Samba, cortafuegos, fail2ban y copias de seguridad programadas",
+      "Red corporativa en Packet Tracer con 9 VLANs, routing inter-VLAN, DHCP y ACLs",
+      "Proyecto intermodular en equipo; la documentación describe lo realmente configurado, contrastado con las capturas"
+    ],
+    "stack": [
+      "Ubuntu Server",
+      "BIND9",
+      "Apache",
+      "Samba",
+      "UFW",
+      "fail2ban",
+      "Packet Tracer",
+      "MySQL",
+      "XML/XSLT"
+    ],
+    "repo": "https://github.com/ndoreste/asir-infra-lab",
     "demo": null,
-    "tier": "more",
+    "tier": "featured",
     "year": 2026,
-    "tags": ["Web"],
+    "tags": [
+      "Sistemas",
+      "Ciberseguridad"
+    ],
+    "private": false
+  },
+  {
+    "slug": "interactive-test-platform",
+    "name": "Interactive Test Platform",
+    "summary": "Plataforma de estudio para ASIR con tests autocorregibles, penalización de examen, laboratorio de errores, flashcards y simulacro cronometrado.",
+    "highlights": [
+      "12 tests por asignatura con corrección según el sistema de puntuación del examen",
+      "Laboratorio de errores que genera tests solo con las preguntas falladas, guardadas en localStorage",
+      "Web estática sin backend ni build, adaptada a móvil"
+    ],
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React (CDN)"
+    ],
+    "repo": "https://github.com/ndoreste/interactive-test-platform",
+    "demo": "https://ndoreste.github.io/interactive-test-platform/",
+    "tier": "featured",
+    "year": 2026,
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "profesor-b2",
     "name": "Profesor B2",
     "summary": "Profesor de inglés personal para preparar el Cambridge B2 First, con servidor Express, Supabase y contenido propio por secciones.",
-    "stack": ["Node.js", "Express", "Supabase", "Vercel"],
+    "stack": [
+      "Node.js",
+      "Express",
+      "Supabase",
+      "Vercel"
+    ],
     "repo": null,
     "demo": "https://profesor-b2.vercel.app",
     "tier": "more",
     "year": 2026,
-    "tags": ["Web", "Automatización/IA"],
+    "tags": [
+      "Web",
+      "Automatización/IA"
+    ],
     "private": true
+  },
+  {
+    "slug": "attendance-record-signature-app",
+    "name": "Attendance Record Signature App",
+    "summary": "Aplicación web para registrar asistencia con dos firmas dibujadas en pantalla y exportación del listado a Excel.",
+    "stack": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "ExcelJS",
+      "Canvas API"
+    ],
+    "repo": "https://github.com/ndoreste/attendance-record-signature-app",
+    "demo": null,
+    "tier": "more",
+    "year": 2026,
+    "tags": [
+      "Web"
+    ],
+    "private": false
   },
   {
     "slug": "jarvis-asistente",
     "name": "Jarvis · página y privacidad",
     "summary": "Página del asistente personal Jarvis y su política de privacidad.",
-    "stack": ["HTML"],
+    "stack": [
+      "HTML"
+    ],
     "repo": "https://github.com/ndoreste/jarvis-asistente",
     "demo": null,
     "tier": "more",
     "year": 2026,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "python-katas-practice",
     "name": "Python Katas",
     "summary": "40 katas de Python en notebooks para practicar lógica, funciones, listas, diccionarios y excepciones.",
-    "stack": ["Python", "Jupyter"],
+    "stack": [
+      "Python",
+      "Jupyter"
+    ],
     "repo": "https://github.com/ndoreste/python-katas-practice",
     "demo": null,
     "tier": "more",
     "year": 2026,
-    "tags": ["Sistemas"],
+    "tags": [
+      "Sistemas"
+    ],
     "private": false
   },
   {
     "slug": "javascript-katas-practice",
     "name": "JavaScript Katas",
     "summary": "Ejercicios de JavaScript y DOM para practicar lógica, sintaxis y resolución de problemas.",
-    "stack": ["JavaScript"],
+    "stack": [
+      "JavaScript"
+    ],
     "repo": "https://github.com/ndoreste/javascript-katas-practice",
     "demo": null,
     "tier": "more",
     "year": 2025,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "sql-practice-project",
     "name": "SQL Practice",
     "summary": "Práctica de SQL: consultas relacionales, filtrado y fundamentos de bases de datos.",
-    "stack": ["SQL"],
+    "stack": [
+      "SQL"
+    ],
     "repo": "https://github.com/ndoreste/sql-practice-project",
     "demo": null,
     "tier": "more",
     "year": 2026,
-    "tags": ["Sistemas"],
+    "tags": [
+      "Sistemas"
+    ],
     "private": false
   },
   {
     "slug": "interactive-test-platform-turquoise",
     "name": "Interactive Test Platform Turquoise",
     "summary": "Variante visual de la plataforma de tests, hecha como práctica de personalización de interfaz.",
-    "stack": ["HTML", "CSS", "JavaScript"],
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
     "repo": "https://github.com/ndoreste/interactive-test-platform-turquoise",
     "demo": "https://ndoreste.github.io/interactive-test-platform-turquoise/",
     "tier": "more",
     "year": 2026,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "portfolio",
     "name": "Portfolio en Next.js",
     "summary": "Ejercicio de Lenguajes de Marcas de 1º de ASIR: portfolio personal en Next.js. Archivado.",
-    "stack": ["Next.js", "TypeScript", "Tailwind CSS"],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
     "repo": "https://github.com/ndoreste/portfolio",
     "demo": null,
     "tier": "archive",
     "year": 2026,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "equipment-configuration-recognition-guide",
     "name": "Guía de configuración y reconocimiento de equipos",
     "summary": "Manual de configuración y reconocimiento de equipos, práctica de 1º de ASIR. Archivado.",
-    "stack": ["HTML"],
+    "stack": [
+      "HTML"
+    ],
     "repo": "https://github.com/ndoreste/equipment-configuration-recognition-guide",
     "demo": null,
     "tier": "archive",
     "year": 2026,
-    "tags": ["Sistemas"],
+    "tags": [
+      "Sistemas"
+    ],
     "private": false
   },
   {
     "slug": "personal-portfolio-html-css",
     "name": "Primer portfolio en HTML y CSS",
     "summary": "Mi primer portfolio en HTML y CSS, práctica de frontend de 2025. Archivado.",
-    "stack": ["HTML", "CSS"],
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
     "repo": "https://github.com/ndoreste/personal-portfolio-html-css",
     "demo": "https://ndoreste.github.io/personal-portfolio-html-css/",
     "tier": "archive",
     "year": 2026,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "star-wars-landing-page",
     "name": "Landing de Star Wars",
     "summary": "Landing page temática de Star Wars con HTML y CSS, práctica de frontend de 2025. Archivado.",
-    "stack": ["HTML", "CSS"],
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
     "repo": "https://github.com/ndoreste/star-wars-landing-page",
     "demo": null,
     "tier": "archive",
     "year": 2025,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "nasa-landing-page",
     "name": "Landing inspirada en la NASA",
     "summary": "Landing page inspirada en la NASA con HTML y CSS responsive, práctica de frontend de 2025. Archivado.",
-    "stack": ["HTML", "CSS"],
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
     "repo": "https://github.com/ndoreste/nasa-landing-page",
     "demo": null,
     "tier": "archive",
     "year": 2025,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "tooltip-component-css",
     "name": "Componente tooltip en CSS",
     "summary": "Componente tooltip con HTML y CSS, práctica de frontend de 2025. Archivado.",
-    "stack": ["HTML", "CSS"],
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
     "repo": "https://github.com/ndoreste/tooltip-component-css",
     "demo": null,
     "tier": "archive",
     "year": 2025,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "profile-card-component",
     "name": "Tarjeta de perfil",
     "summary": "Tarjeta de perfil con HTML y CSS, práctica de frontend de 2025. Archivado.",
-    "stack": ["HTML", "CSS"],
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
     "repo": "https://github.com/ndoreste/profile-card-component",
     "demo": null,
     "tier": "archive",
     "year": 2025,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "css-pseudo-elements-practice",
     "name": "Práctica de pseudoelementos CSS",
     "summary": "Práctica de frontend de 2025 sobre pseudoelementos CSS. Archivado.",
-    "stack": ["HTML", "CSS"],
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
     "repo": "https://github.com/ndoreste/css-pseudo-elements-practice",
     "demo": null,
     "tier": "archive",
     "year": 2025,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "css-combinators-practice",
     "name": "Práctica de combinadores CSS",
     "summary": "Práctica de frontend de 2025 sobre combinadores CSS. Archivado.",
-    "stack": ["HTML", "CSS"],
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
     "repo": "https://github.com/ndoreste/css-combinators-practice",
     "demo": null,
     "tier": "archive",
     "year": 2025,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "css-selectors-practice",
     "name": "Práctica de selectores CSS",
     "summary": "Práctica de frontend de 2025 sobre selectores CSS. Archivado.",
-    "stack": ["HTML", "CSS"],
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
     "repo": "https://github.com/ndoreste/css-selectors-practice",
     "demo": null,
     "tier": "archive",
     "year": 2025,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   },
   {
     "slug": "frontend-practice-layout-01",
     "name": "Práctica de maquetación 01",
     "summary": "Práctica de frontend de 2025 sobre maquetación básica con HTML y CSS. Archivado.",
-    "stack": ["HTML", "CSS"],
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
     "repo": "https://github.com/ndoreste/frontend-practice-layout-01",
     "demo": null,
     "tier": "archive",
     "year": 2025,
-    "tags": ["Web"],
+    "tags": [
+      "Web"
+    ],
     "private": false
   }
 ]

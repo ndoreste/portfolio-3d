@@ -1,5 +1,5 @@
 // Render de proyectos desde src/data/projects.json (datos separados del código).
-const TAGS = ['Ciberseguridad', 'Sistemas', 'Automatización/IA', 'Web'];
+const TAGS = ['Automatización/IA', 'Web', 'Sistemas', 'Ciberseguridad'];
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
